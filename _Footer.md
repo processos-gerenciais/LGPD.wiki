@@ -1,0 +1,1 @@
+Os termos aqui apresentados não devem ser considerados orientações, referências ou indicações que possam ou devam ser utilizados em ações ou decisões, principalmente, mas não exclusivamente, para aquelas que importem ou acarretem efeitos jurídicos ou legais. Considere o repositório como work-in-progress e faça a dupla checagem das informações aqui encontradas.
